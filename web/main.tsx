@@ -85,7 +85,7 @@ function App() {
       <section className="account">
         <div className="brand">
           <span className="brand-icon" aria-hidden="true"><i /><i /><i /></span>
-          Перекличка
+          minigram
         </div>
 
         {session === 'loading' && <p role="status">Проверяем сессию…</p>}

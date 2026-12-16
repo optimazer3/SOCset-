@@ -1,4 +1,4 @@
-const cacheName = 'socset-offline-v1';
+const cacheName = 'socset-offline-v2';
 const offlinePage = '/offline.html';
 
 self.addEventListener('install', event => {
